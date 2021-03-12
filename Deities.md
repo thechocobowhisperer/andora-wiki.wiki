@@ -1,1 +1,1 @@
-Deities in [Andora](./) consist of [gods](gods.md), [demigods](demigods.md), and [patrons](patrons.md).
+Deities in [Andora](./) consist of [gods](Gods), [demigods](Demigods), and [patrons](Patrons).
