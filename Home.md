@@ -8,7 +8,7 @@ Welcome to the Andora wiki!
 
 ## Regions
 
-There are 6 [Regions](Regions) of Andora.
+There are 6 [regions](Regions) of Andora.
 
 * [Blueridge](Blueridge)
 * [Xeque](Xeque)
