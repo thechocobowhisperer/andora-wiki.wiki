@@ -1,1 +1,1 @@
-Patrons are considered somewhat of lesser [gods](God)
+Patrons are considered somewhat of lesser [gods](Gods)
