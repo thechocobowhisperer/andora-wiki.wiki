@@ -10,4 +10,4 @@ Welcome to the Andora wiki!
 
 ## Deities
 
-[Deities](deities.md)
+[Deities](deities)
