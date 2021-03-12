@@ -1,0 +1,1 @@
+Demigods are a subset of the [deities](Deities) in [Andora](./) and they have power somewhere between [patrons](Patrons) and [gods](Gods).
